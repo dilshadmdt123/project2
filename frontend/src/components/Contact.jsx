@@ -58,7 +58,7 @@ export default function Contact() {
           onChange={handleChange}
           required
         />
-        <button type="submit">Send Message</button>
+        <button type="submit">Send Message here</button>
       </form>
     </section>
   );
